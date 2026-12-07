@@ -1,3 +1,4 @@
+header: peer line
 line 1: initial
 line 2: peer update
 line 3: peer new commit
